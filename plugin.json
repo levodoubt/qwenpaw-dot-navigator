@@ -1,0 +1,20 @@
+{
+  "id": "dot-navigator-plugin",
+  "name": {
+    "zh-CN": "消息导航圆点",
+    "en-US": "Message Navigator Dots"
+  },
+  "version": "1.0.0",
+  "type": "frontend",
+  "description": {
+    "zh-CN": "在聊天界面顶部显示一排横着的小圆点，代表用户发出的每一条消息；点击圆点滚动定位到对应位置",
+    "en-US": "Display a row of dots at the top of the chat, each representing a user message; click a dot to scroll to that message"
+  },
+  "author": "Levodoubt",
+  "entry": {
+    "frontend": "dist/index.js"
+  },
+  "dependencies": [],
+  "min_version": "1.1.5",
+  "meta": {}
+}
